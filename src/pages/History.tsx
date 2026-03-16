@@ -1,30 +1,29 @@
-import { useEffect, useState } from "react";
-import { songsApi } from "../api/songsApi";
+import { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { fetchHistory } from "../store/historySlice";
+import { RootState, AppDispatch } from "../store/store";
 import { History as HistoryIcon } from "lucide-react";
 
 export default function History() {
-  const [history, setHistory] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const dispatch = useDispatch<AppDispatch>();
+  const { items: history, loading } = useSelector((state: RootState) => state.history);
 
   useEffect(() => {
-    songsApi.getAllHistory().then(data => {
-      setHistory(data);
-      setLoading(false);
-    });
-  }, []);
+    dispatch(fetchHistory());
+  }, [dispatch]);
 
   return (
     <div style={{ direction: "rtl" }}>
-      <h1 className="gradient-text" style={{ fontSize: "24px", fontWeight: "bold", marginBottom: "24px" }}>
+      <h1 className="gradient-text songs-title" style={{ marginBottom: "24px" }}>
         היסטוריית האזנה
       </h1>
 
       <div className="card-glass" style={{ overflow: "hidden" }}>
         {loading ? (
-          <div style={{ padding: "32px", textAlign: "center", color: "#6B5A8E" }}>טוען...</div>
+          <div className="loading-text">טוען...</div>
         ) : history.length === 0 ? (
-          <div style={{ padding: "48px", textAlign: "center", color: "#6B5A8E" }}>
-            <HistoryIcon size={48} style={{ margin: "0 auto 16px", opacity: 0.3 }} />
+          <div className="empty-state">
+            <HistoryIcon size={48} style={{ margin: "0 auto 16px", opacity: 0.3, display: "block" }} />
             <p>אין היסטוריית האזנה עדיין</p>
           </div>
         ) : (

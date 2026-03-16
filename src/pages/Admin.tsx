@@ -1,81 +1,79 @@
 import { useEffect, useState } from "react";
-import { songsApi } from "../api/songsApi";
+import { useDispatch, useSelector } from "react-redux";
+import { fetchSongs, deleteSong, updateSong, addSong } from "../store/songsSlice";
+import { Song } from "../api/songsApi";
+import { RootState, AppDispatch } from "../store/store";
 import { Plus, Trash2, Music, Upload, X, Pencil, Check } from "lucide-react";
 
+
+interface EditForm {
+  [key: string]: string;
+  title: string;
+  artistName: string;
+  genre: string;
+  lyricsSummary: string;
+}
+
+
 export default function Admin() {
-  const [songs, setSongs] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const dispatch = useDispatch<AppDispatch>();
+  const { items: songs, loading } = useSelector((state: RootState) => state.songs);
+
   const [saving, setSaving] = useState(false);
   const [showForm, setShowForm] = useState(false);
   const [artistName, setArtistName] = useState("");
-  const [audioFile, setAudioFile] = useState(null);
-  const [editingSong, setEditingSong] = useState(null);
-  const [editForm, setEditForm] = useState({});
+  const [audioFile, setAudioFile] = useState<File | null>(null);
+  const [editingSong, setEditingSong] = useState<number | null>(null);
+  const [editForm, setEditForm] = useState<EditForm>({
+    title: "", artistName: "", genre: "", lyricsSummary: ""
+  });
 
   useEffect(() => {
-    loadSongs();
-  }, []);
+    dispatch(fetchSongs());
+  }, [dispatch]);
 
-  const loadSongs = () => {
-    songsApi.getAllSongs().then(data => {
-      setSongs(data);
-      setLoading(false);
-    });
-  };
-
-  const handleUpload = async (e) => {
+  const handleUpload = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!audioFile || !artistName) return;
     setSaving(true);
-    await songsApi.uploadSong(audioFile, artistName);
+    await dispatch(addSong({ audioFile, artistName }));
     setArtistName("");
     setAudioFile(null);
     setShowForm(false);
     setSaving(false);
-    loadSongs();
   };
 
-  const handleDelete = async (id) => {
+  const handleDelete = async (id: number) => {
     if (!confirm("למחוק את השיר?")) return;
-    await songsApi.deleteSong(id);
-    setSongs(songs.filter(s => s.songId !== id));
+    dispatch(deleteSong(id));
   };
 
-  const startEdit = (song) => {
-    setEditingSong(song.songId);
-    setEditForm({
-      title: song.title,
-      artistName: song.artistName,
-      genre: song.genre,
-      lyricsSummary: song.lyricsSummary,
-    });
-  };
 
-  const handleSaveEdit = async (id) => {
-    await songsApi.updateSong(id, editForm);
+
+const startEdit = (song: Song) => {
+  setEditingSong(song.songId);
+  setEditForm({
+    title: song.title,
+    artistName: song.artistName,
+    genre: song.genre,
+    lyricsSummary: song.lyricsSummary ?? "",
+  });
+};
+
+  const handleSaveEdit = async (id: number) => {
+    await dispatch(updateSong({ id, fields: editForm }));
     setEditingSong(null);
-    loadSongs();
-  };
-
-  const inputStyle = {
-    padding: "4px 8px", borderRadius: "8px",
-    border: "1px solid rgba(124,58,237,0.4)",
-    background: "rgba(15,10,30,0.8)", color: "white",
-    outline: "none", fontSize: "13px", width: "100%"
   };
 
   return (
     <div style={{ direction: "rtl" }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "24px" }}>
-        <h1 className="gradient-text" style={{ fontSize: "24px", fontWeight: "bold", margin: 0 }}>
-          ניהול מאגר שירים
-        </h1>
+      <div className="admin-header">
+        <h1 className="gradient-text songs-title">ניהול מאגר שירים</h1>
         <button onClick={() => setShowForm(!showForm)} className="btn-primary" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
           <Plus size={16} /> הוסף שיר
         </button>
       </div>
 
-      {/* Upload Form */}
       {showForm && (
         <div className="card-glass" style={{ padding: "24px", marginBottom: "24px" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "16px" }}>
@@ -84,23 +82,23 @@ export default function Admin() {
               <X size={20} />
             </button>
           </div>
-          <form onSubmit={handleUpload} style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+          <form onSubmit={handleUpload} className="form-upload">
             <div>
-              <label style={{ color: "#A99DC7", fontSize: "12px", display: "block", marginBottom: "6px" }}>שם הזמר</label>
+              <label className="form-label">שם הזמר</label>
               <input
                 value={artistName}
                 onChange={e => setArtistName(e.target.value)}
                 placeholder="שם הזמר..."
                 required
-                style={{ width: "100%", padding: "10px 12px", borderRadius: "12px", border: "1px solid rgba(124,58,237,0.3)", background: "rgba(15,10,30,0.8)", color: "white", outline: "none", boxSizing: "border-box" }}
+                className="form-input"
               />
             </div>
             <div>
-              <label style={{ color: "#A99DC7", fontSize: "12px", display: "block", marginBottom: "6px" }}>קובץ שמע</label>
+              <label className="form-label">קובץ שמע</label>
               <input
                 type="file"
                 accept="audio/*"
-                onChange={e => setAudioFile(e.target.files[0])}
+                onChange={e => setAudioFile(e.target.files?.[0] ?? null)}
                 required
                 style={{ color: "white" }}
               />
@@ -118,16 +116,15 @@ export default function Admin() {
         </div>
       )}
 
-      {/* Songs Table */}
       <div className="card-glass" style={{ overflow: "hidden" }}>
         <div style={{ padding: "16px", borderBottom: "1px solid rgba(124,58,237,0.2)" }}>
           <h2 style={{ margin: 0, color: "white" }}>שירים במאגר ({songs.length})</h2>
         </div>
         {loading ? (
-          <div style={{ padding: "32px", textAlign: "center", color: "#6B5A8E" }}>טוען...</div>
+          <div className="loading-text">טוען...</div>
         ) : songs.length === 0 ? (
-          <div style={{ padding: "48px", textAlign: "center", color: "#6B5A8E" }}>
-            <Music size={48} style={{ margin: "0 auto 16px", opacity: 0.3 }} />
+          <div className="empty-state">
+            <Music size={48} style={{ margin: "0 auto 16px", opacity: 0.3, display: "block" }} />
             <p>אין שירים במאגר עדיין</p>
           </div>
         ) : (
@@ -145,24 +142,26 @@ export default function Admin() {
                   {editingSong === song.songId ? (
                     <>
                       <td style={{ padding: "8px 16px" }}>
-                        <input value={editForm.title} onChange={e => setEditForm(f => ({ ...f, title: e.target.value }))} style={inputStyle} />
+                        <input value={editForm.title} onChange={e => setEditForm(f => ({ ...f, title: e.target.value }))} className="table-input" />
                       </td>
                       <td style={{ padding: "8px 16px" }}>
-                        <input value={editForm.artistName} onChange={e => setEditForm(f => ({ ...f, artistName: e.target.value }))} style={inputStyle} />
+                        <input value={editForm.artistName} onChange={e => setEditForm(f => ({ ...f, artistName: e.target.value }))} className="table-input" />
                       </td>
                       <td style={{ padding: "8px 16px" }}>
-                        <input value={editForm.genre} onChange={e => setEditForm(f => ({ ...f, genre: e.target.value }))} style={inputStyle} />
+                        <input value={editForm.genre} onChange={e => setEditForm(f => ({ ...f, genre: e.target.value }))} className="table-input" />
                       </td>
                       <td style={{ padding: "8px 16px" }}>
-                        <input value={editForm.lyricsSummary} onChange={e => setEditForm(f => ({ ...f, lyricsSummary: e.target.value }))} style={inputStyle} />
+                        <input value={editForm.lyricsSummary} onChange={e => setEditForm(f => ({ ...f, lyricsSummary: e.target.value }))} className="table-input" />
                       </td>
-                      <td style={{ padding: "8px 16px", display: "flex", gap: "8px" }}>
-                        <button onClick={() => handleSaveEdit(song.songId)} style={{ background: "none", border: "none", cursor: "pointer", color: "#34D399" }}>
-                          <Check size={16} />
-                        </button>
-                        <button onClick={() => setEditingSong(null)} style={{ background: "none", border: "none", cursor: "pointer", color: "#6B5A8E" }}>
-                          <X size={16} />
-                        </button>
+                      <td style={{ padding: "8px 16px" }}>
+                        <div style={{ display: "flex", gap: "8px" }}>
+                          <button onClick={() => handleSaveEdit(song.songId)} style={{ background: "none", border: "none", cursor: "pointer", color: "#34D399" }}>
+                            <Check size={16} />
+                          </button>
+                          <button onClick={() => setEditingSong(null)} style={{ background: "none", border: "none", cursor: "pointer", color: "#6B5A8E" }}>
+                            <X size={16} />
+                          </button>
+                        </div>
                       </td>
                     </>
                   ) : (
@@ -170,7 +169,7 @@ export default function Admin() {
                       <td style={{ padding: "12px 16px", color: "white", fontSize: "14px", fontWeight: "600" }}>{song.title}</td>
                       <td style={{ padding: "12px 16px", color: "#A99DC7", fontSize: "14px" }}>{song.artistName}</td>
                       <td style={{ padding: "12px 16px" }}>
-                        <span style={{ fontSize: "11px", padding: "2px 8px", borderRadius: "20px", background: "rgba(124,58,237,0.25)", color: "#C4B5FD" }}>{song.genre}</span>
+                        <span className="song-genre">{song.genre}</span>
                       </td>
                       <td style={{ padding: "12px 16px", color: "#A99DC7", fontSize: "12px", maxWidth: "200px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{song.lyricsSummary}</td>
                       <td style={{ padding: "12px 16px" }}>
