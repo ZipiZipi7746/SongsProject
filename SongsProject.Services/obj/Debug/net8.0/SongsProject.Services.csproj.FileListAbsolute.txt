@@ -30,3 +30,8 @@ C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.xml
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\obj\Debug\net8.0\SongsProject.Services.sourcelink.json
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Services\bin\Debug\net8.0\Microsoft.Extensions.Options.dll

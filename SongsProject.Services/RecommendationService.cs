@@ -1,42 +1,64 @@
 ﻿using System.Net.Http.Headers;
 using System.Text;
 using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Caching.Memory;
 using Newtonsoft.Json;
 using SongsProject.Models;
 using SongsProject.Repositories.Interfaces;
 
 namespace SongsProject.Services
 {
+    /// <summary>
+    /// שירות מנוע ההמלצות - אחראי על יצירת המלצות מוזיקה אישיות
+    /// באמצעות בינה מלאכותית (GPT) לפי היסטוריית האזנה וזמן נוכחי
+    /// </summary>
     public class RecommendationEngineService
     {
         private readonly ISongRepository _songRepo;
         private readonly IListeningHistoryRepository _historyRepo;
         private readonly IRecommendationRepository _recommendationRepo;
         private readonly string _apiKey;
+        private readonly IMemoryCache _cache;
 
         public RecommendationEngineService(
             ISongRepository songRepo,
             IListeningHistoryRepository historyRepo,
             IRecommendationRepository recommendationRepo,
-            IConfiguration config)
+            IConfiguration config,
+            IMemoryCache cache)
         {
             _songRepo = songRepo;
             _historyRepo = historyRepo;
             _recommendationRepo = recommendationRepo;
             _apiKey = config["OpenAI:ApiKey"] ?? "";
+            _cache = cache;
         }
 
+        /// <summary>
+        /// מייצר המלצות שירים אישיות למשתמש לפי היסטוריית האזנה.
+        /// התוצאה נשמרת ב-Cache למשך 30 דקות למניעת קריאות מיותרות ל-AI.
+        /// אם המשתמש שמע את כל השירים - מחזיר את השירים שאהב הכי הרבה.
+        /// </summary>
+        /// <param name="userId">מזהה המשתמש</param>
+        /// <returns>רשימת שירים מומלצים</returns>
         public async Task<List<Song>> GenerateRecommendations(int userId)
         {
+            // בדיקה אם יש תוצאה שמורה ב-Cache
+            var cacheKey = $"recommendations_{userId}";
+            if (_cache.TryGetValue(cacheKey, out List<Song>? cached) && cached != null)
+                return cached;
+
             var history = _historyRepo.GetAll()
                 .Where(h => h.UserId == userId)
                 .ToList();
 
             var allSongs = _songRepo.GetAll().ToList();
 
+            // אם אין היסטוריה - אין על מה לבסס המלצות
             if (!history.Any())
                 return new List<Song>();
 
+            // סיכום היסטוריה - כמה פעמים שמע כל שיר וסה"כ זמן האזנה
             var historySummary = history
                 .GroupBy(h => h.SongId)
                 .Select(g => {
@@ -55,8 +77,8 @@ namespace SongsProject.Services
                 .OrderByDescending(x => x.totalSeconds)
                 .ToList();
 
+            // שירים שהמשתמש עוד לא שמע
             var heardIds = historySummary.Select(x => x.songId).ToHashSet();
-
             var unheardSongs = allSongs.Where(s => !heardIds.Contains(s.SongId)).Select(s => new {
                 id = s.SongId,
                 title = s.Title,
@@ -65,6 +87,7 @@ namespace SongsProject.Services
                 summary = s.LyricsSummary
             }).ToList();
 
+            // אם שמע את כל השירים - מחזיר את האהובים עליו
             if (!unheardSongs.Any())
                 return allSongs
                     .Where(s => heardIds.Contains(s.SongId))
@@ -72,6 +95,7 @@ namespace SongsProject.Services
                     .Take(5)
                     .ToList();
 
+            // בניית Prompt ל-GPT עם היסטוריה ושירים זמינים
             var prompt = $@"
 אתה מנוע המלצות מוזיקה חכם.
 
@@ -114,6 +138,7 @@ namespace SongsProject.Services
                 var ids = ((Newtonsoft.Json.Linq.JArray)parsed.recommendedIds)
                     .Select(x => (int)x).ToList();
 
+                // שמירת ההמלצות במסד הנתונים
                 foreach (var id in ids)
                 {
                     var existing = _recommendationRepo.GetAll()
@@ -129,10 +154,14 @@ namespace SongsProject.Services
                     }
                 }
 
-                return allSongs.Where(s => ids.Contains(s.SongId)).ToList();
+                // שמירה ב-Cache ל-30 דקות
+                var songs = allSongs.Where(s => ids.Contains(s.SongId)).ToList();
+                _cache.Set(cacheKey, songs, TimeSpan.FromMinutes(30));
+                return songs;
             }
             catch
             {
+                // במקרה של כשל - מחזיר שירים שכבר אהב
                 return allSongs
                     .Where(s => heardIds.Contains(s.SongId))
                     .OrderByDescending(s => historySummary.FirstOrDefault(h => h.songId == s.SongId)?.totalSeconds ?? 0)
@@ -141,8 +170,20 @@ namespace SongsProject.Services
             }
         }
 
+        /// <summary>
+        /// מייצר המלצות שירים לפי הזמן הנוכחי - יום בשבוע, שעה, חודש.
+        /// משלב את הזמן עם טעם אישי של המשתמש.
+        /// התוצאה נשמרת ב-Cache למשך 15 דקות.
+        /// </summary>
+        /// <param name="userId">מזהה המשתמש</param>
+        /// <returns>רשימת שירים מתאימים לזמן הנוכחי</returns>
         public async Task<List<Song>> GetTimeBasedSongs(int userId)
         {
+            // בדיקה אם יש תוצאה שמורה ב-Cache
+            var cacheKey = $"timebased_{userId}";
+            if (_cache.TryGetValue(cacheKey, out List<Song>? cached) && cached != null)
+                return cached;
+
             var allSongs = _songRepo.GetAll().ToList();
             var now = DateTime.Now;
             var dayOfWeek = now.DayOfWeek;
@@ -153,6 +194,7 @@ namespace SongsProject.Services
                 .Where(h => h.UserId == userId)
                 .ToList();
 
+            // סיכום היסטוריה לשליחה ל-GPT
             var history = historyRaw
                 .GroupBy(h => h.SongId)
                 .Select(g => {
@@ -177,6 +219,7 @@ namespace SongsProject.Services
                 summary = s.LyricsSummary
             }).ToList();
 
+            // בניית Prompt עם פרטי הזמן והיסטוריה
             var prompt = $@"
 אתה מנוע המלצות מוזיקה.
 
@@ -223,7 +266,10 @@ namespace SongsProject.Services
                 var ids = ((Newtonsoft.Json.Linq.JArray)parsed.recommendedIds)
                     .Select(x => (int)x).ToList();
 
-                return allSongs.Where(s => ids.Contains(s.SongId)).ToList();
+                // שמירה ב-Cache ל-15 דקות
+                var songs = allSongs.Where(s => ids.Contains(s.SongId)).ToList();
+                _cache.Set(cacheKey, songs, TimeSpan.FromMinutes(15));
+                return songs;
             }
             catch
             {
@@ -231,6 +277,11 @@ namespace SongsProject.Services
             }
         }
 
+        /// <summary>
+        /// כשמנהל מוסיף שיר חדש - בודק לכל משתמש אם השיר מתאים לו
+        /// לפי היסטוריית ההאזנה שלו, ומוסיף המלצה אוטומטית אם כן.
+        /// </summary>
+        /// <param name="newSongId">מזהה השיר החדש שנוסף</param>
         public async Task UpdateRecommendationsForAllUsers(int newSongId)
         {
             var allSongs = _songRepo.GetAll().ToList();
@@ -240,6 +291,7 @@ namespace SongsProject.Services
             var allHistory = _historyRepo.GetAll().ToList();
             var userIds = allHistory.Select(h => h.UserId).Distinct().ToList();
 
+            // עבור כל משתמש שיש לו היסטוריה
             foreach (var userId in userIds)
             {
                 var userHistory = allHistory.Where(h => h.UserId == userId).ToList();
@@ -257,6 +309,7 @@ namespace SongsProject.Services
                         };
                     }).ToList();
 
+                // שאלת GPT אם השיר החדש מתאים למשתמש
                 var prompt = $@"
 משתמש האזין לשירים הבאים:
 {JsonConvert.SerializeObject(historySummary)}
@@ -293,6 +346,7 @@ namespace SongsProject.Services
                     string content = result.choices[0].message.content;
                     var parsed = JsonConvert.DeserializeObject<dynamic>(content)!;
 
+                    // אם מתאים - מוסיף המלצה למשתמש
                     bool suitable = (bool)parsed.suitable;
                     if (suitable)
                     {

@@ -24,3 +24,4 @@ C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Repositories\bin\De
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Repositories\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.xml
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Repositories\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
 C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Repositories\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\user1\Desktop\programming\SongsProject\SongsProject.Repositories\obj\Debug\net8.0\SongsProject.Repositories.sourcelink.json

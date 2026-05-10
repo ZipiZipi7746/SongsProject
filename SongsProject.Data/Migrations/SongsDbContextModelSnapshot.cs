@@ -44,9 +44,11 @@ namespace SongsProject.Data.Migrations
 
                     b.HasKey("HistoryId");
 
-                    b.HasIndex("SongId");
+                    b.HasIndex("SongId")
+                        .HasDatabaseName("IX_ListeningHistory_SongId");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("UserId")
+                        .HasDatabaseName("IX_ListeningHistory_UserId");
 
                     b.ToTable("ListeningHistories");
                 });
@@ -78,7 +80,8 @@ namespace SongsProject.Data.Migrations
 
                     b.HasIndex("SongId");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("UserId")
+                        .HasDatabaseName("IX_Recommendation_UserId");
 
                     b.ToTable("Recommendations");
                 });
@@ -93,7 +96,8 @@ namespace SongsProject.Data.Migrations
 
                     b.Property<string>("ArtistName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("AudioUrl")
                         .IsRequired()
@@ -101,20 +105,26 @@ namespace SongsProject.Data.Migrations
 
                     b.Property<string>("Genre")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("LyricsSummary")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(1000)
+                        .HasColumnType("nvarchar(1000)");
 
                     b.Property<DateTime>("ReleaseDate")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Title")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
 
                     b.HasKey("SongId");
+
+                    b.HasIndex("Genre")
+                        .HasDatabaseName("IX_Song_Genre");
 
                     b.ToTable("Songs");
                 });
@@ -164,7 +174,7 @@ namespace SongsProject.Data.Migrations
 
                     b.Property<string>("Email")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("PasswordHash")
                         .IsRequired()
@@ -179,6 +189,10 @@ namespace SongsProject.Data.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("UserId");
+
+                    b.HasIndex("Email")
+                        .IsUnique()
+                        .HasDatabaseName("IX_Users_Email");
 
                     b.ToTable("Users");
                 });

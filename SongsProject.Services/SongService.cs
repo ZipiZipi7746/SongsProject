@@ -1,4 +1,5 @@
-﻿using SongsProject.Models;
+﻿using Microsoft.Extensions.Configuration;
+using SongsProject.Models;
 using SongsProject.Repositories.Interfaces;
 
 namespace SongsProject.Services
@@ -6,14 +7,17 @@ namespace SongsProject.Services
     public class SongService
     {
         private readonly ISongRepository _repo;
-        private AIService _aiService = new AIService();
+        private readonly AIService _aiService;
 
-        public SongService(ISongRepository repo) { _repo = repo; }
+        public SongService(ISongRepository repo, IConfiguration config)
+        {
+            _repo = repo;
+            _aiService = new AIService(config);
+        }
 
         public async Task<Song> ProcessAndSaveSong(string filePath)
         {
             var aiResult = await _aiService.AnalyzeSongMetadata(filePath);
-
             var newSong = new Song
             {
                 Title = aiResult.Title,
@@ -21,7 +25,6 @@ namespace SongsProject.Services
                 Genre = aiResult.Genre,
                 ReleaseDate = DateTime.Now
             };
-
             await _repo.AddSongAsync(newSong);
             return newSong;
         }

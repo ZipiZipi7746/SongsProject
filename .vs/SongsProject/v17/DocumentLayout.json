@@ -3,64 +3,116 @@
   "WorkspaceRootPath": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|solutionrelative:songsproject.models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\songsproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\songsproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\recommendationserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\recommendationserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\recommendationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\recommendationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\recommendation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|solutionrelative:songsproject.models\\recommendation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\listeninghistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\listeninghistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songsproject.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songsproject.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\servicedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\servicedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\listeninghistoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\listeninghistoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\interfaces\\isongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\interfaces\\isongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songsproject.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songsproject.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\listeninghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\listeninghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875FAEE2-B826-4248-8419-C14B3FF5253A}|SongsProject.Data\\SongsProject.Data.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.data\\songsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875FAEE2-B826-4248-8419-C14B3FF5253A}|SongsProject.Data\\SongsProject.Data.csproj|solutionrelative:songsproject.data\\songsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\listeninghistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\listeninghistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\recommendationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\recommendationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\recommendationserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\recommendationserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\servicedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\servicedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\songrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\songrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\songsproject.repositories.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\songsproject.repositories.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\songsproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\songsproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\recommendation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|solutionrelative:songsproject.models\\recommendation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\dtos\\songdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -71,20 +123,8 @@
       "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\songtagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|solutionrelative:songsproject.models\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29614BF6-589E-4809-8229-FE87D05FC98A}|SongsProject.Models\\SongsProject.Models.csproj|solutionrelative:songsproject.models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\listeninghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\listeninghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\songtagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -103,26 +143,6 @@
       "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\songrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|solutionrelative:songsproject.repositories\\songrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{875FAEE2-B826-4248-8419-C14B3FF5253A}|SongsProject.Data\\SongsProject.Data.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.data\\songsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{875FAEE2-B826-4248-8419-C14B3FF5253A}|SongsProject.Data\\SongsProject.Data.csproj|solutionrelative:songsproject.data\\songsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4744645-EE9F-469D-A90D-36FF1A3ACF9A}|SongsProject.Api\\SongsProject.Api.csproj|solutionrelative:songsproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\listeninghistoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\listeninghistoryserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songtagserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songtagserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -135,20 +155,12 @@
       "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\userserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\songserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\songserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\interfaces\\ilisteninghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\interfaces\\ilisteninghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\interfaces\\isongtagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\interfaces\\isongtagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00014D2C-EA44-47A7-8764-1DCB87B5521C}|SongsProject.Services\\SongsProject.Services.csproj|solutionrelative:songsproject.services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{043B67E1-96D6-4F89-AC39-2390EDDCFC84}|SongsProject.Repositories\\SongsProject.Repositories.csproj|c:\\users\\user1\\desktop\\programming\\songsproject\\songsproject.repositories\\songsproject.repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -162,11 +174,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 40,
               "Title": "SongsProject.Repositories.csproj",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongsProject.Repositories.csproj",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\SongsProject.Repositories.csproj",
@@ -180,6 +192,42 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "ISongService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Interfaces\\ISongService.cs",
+              "RelativeDocumentMoniker": "SongsProject.Services\\Interfaces\\ISongService.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Interfaces\\ISongService.cs",
+              "RelativeToolTip": "SongsProject.Services\\Interfaces\\ISongService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:39:43.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json",
+              "RelativeDocumentMoniker": "SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json",
+              "RelativeToolTip": "SongsProject.Api\\bin\\Debug\\net8.0\\appsettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAwAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T22:42:00.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SongsProject.Repositories",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongsProject.Repositories.csproj",
+              "RelativeDocumentMoniker": "SongsProject.Repositories\\SongsProject.Repositories.csproj",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongsProject.Repositories.csproj",
+              "RelativeToolTip": "SongsProject.Repositories\\SongsProject.Repositories.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T13:20:44.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "Recommendation.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Models\\Recommendation.cs",
               "RelativeDocumentMoniker": "SongsProject.Models\\Recommendation.cs",
@@ -191,33 +239,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "AIService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\AIService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\AIService.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\AIService.cs",
               "RelativeToolTip": "SongsProject.Services\\AIService.cs",
-              "ViewState": "AQIAAA8AAAAAAAAAAAAYwBQAAAA8AAAA",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAJIAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T03:28:16.125Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "RecommendationService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\RecommendationService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\RecommendationService.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\RecommendationService.cs",
               "RelativeToolTip": "SongsProject.Services\\RecommendationService.cs",
-              "ViewState": "AQIAAIMAAAAAAAAAAAAtwJAAAAAJAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoBAAAWAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T03:26:25.454Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T03:26:25.454Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 27,
               "Title": "a0037755-ca07-4386-94ed-e20a7bca9c62.mp3",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3",
               "RelativeDocumentMoniker": "SongsProject.Api\\wwwroot\\audio\\a0037755-ca07-4386-94ed-e20a7bca9c62.mp3",
@@ -228,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 23,
               "Title": "Mapper.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Mapper.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\Mapper.cs",
@@ -240,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 28,
               "Title": "SongDto.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Models\\DTOs\\SongDto.cs",
               "RelativeDocumentMoniker": "SongsProject.Models\\DTOs\\SongDto.cs",
@@ -252,43 +299,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": "SongsController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\SongsController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\SongsController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\SongsController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\SongsController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFgAAAAPAAAA",
+              "ViewState": "AQIAADQAAAAAAAAAAAAkwAsAAAASAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T02:31:53.722Z"
+              "WhenOpened": "2026-03-11T02:31:53.722Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 8,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\AuthController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\AuthController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\AuthController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGkAAAABAAAA",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAUwI8AAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T02:29:04.207Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 0,
               "Title": "Song.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Models\\Song.cs",
               "RelativeDocumentMoniker": "SongsProject.Models\\Song.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Models\\Song.cs",
               "RelativeToolTip": "SongsProject.Models\\Song.cs",
-              "ViewState": "AQIAAAsAAAAAAAAAAAAiwBQAAAABAAAA",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAkwBMAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T02:24:23.186Z"
+              "WhenOpened": "2026-03-11T02:24:23.186Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 30,
               "Title": "Users.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Models\\Users.cs",
               "RelativeDocumentMoniker": "SongsProject.Models\\Users.cs",
@@ -300,31 +349,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 2,
               "Title": "SongService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\SongService.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongService.cs",
               "RelativeToolTip": "SongsProject.Services\\SongService.cs",
-              "ViewState": "AQIAAAcAAAAAAAAAAAAowBwAAAABAAAA",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAB8AAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T01:30:53.663Z"
+              "WhenOpened": "2026-03-11T01:30:53.663Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 11,
               "Title": "ListeningHistoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\ListeningHistoryRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\ListeningHistoryRepository.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\ListeningHistoryRepository.cs",
               "RelativeToolTip": "SongsProject.Repositories\\ListeningHistoryRepository.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:29:16.889Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 31,
               "Title": "SongTagRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongTagRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\SongTagRepository.cs",
@@ -336,7 +386,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 32,
               "Title": "RecommendationRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\RecommendationRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\RecommendationRepository.cs",
@@ -348,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 33,
               "Title": "TagRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\TagRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\TagRepository.cs",
@@ -360,7 +410,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 34,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\UserRepository.cs",
@@ -372,19 +422,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 22,
               "Title": "SongRepository.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongRepository.cs",
               "RelativeDocumentMoniker": "SongsProject.Repositories\\SongRepository.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Repositories\\SongRepository.cs",
               "RelativeToolTip": "SongsProject.Repositories\\SongRepository.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAqwAwAAABOAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:28:12.011Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 25,
               "Title": "SongsProject.Api.csproj",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\SongsProject.Api.csproj",
               "RelativeDocumentMoniker": "SongsProject.Api\\SongsProject.Api.csproj",
@@ -392,49 +442,47 @@
               "RelativeToolTip": "SongsProject.Api\\SongsProject.Api.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAKAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-11T01:26:34.509Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T01:26:34.509Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 12,
               "Title": "SongsDbContext.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Data\\SongsDbContext.cs",
               "RelativeDocumentMoniker": "SongsProject.Data\\SongsDbContext.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Data\\SongsDbContext.cs",
               "RelativeToolTip": "SongsProject.Data\\SongsDbContext.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAABAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC4AAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:25:20.715Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 13,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\appsettings.json",
               "RelativeDocumentMoniker": "SongsProject.Api\\appsettings.json",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\appsettings.json",
               "RelativeToolTip": "SongsProject.Api\\appsettings.json",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAXAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-11T01:24:52.781Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T01:24:52.781Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "ListeningHistoryController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\ListeningHistoryController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\ListeningHistoryController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\ListeningHistoryController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\ListeningHistoryController.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAkwDQAAAABAAAA",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAEgAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:18:32.375Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 29,
               "Title": "SongTagsController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\SongTagsController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\SongTagsController.cs",
@@ -446,91 +494,92 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 15,
               "Title": "RecommendationsController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\RecommendationsController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\RecommendationsController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\RecommendationsController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\RecommendationsController.cs",
-              "ViewState": "AQIAABsAAAAAAAAAAAA1wCcAAAAJAAAA",
+              "ViewState": "AQIAACYAAAAAAAAAAAAYwDIAAAA3AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:18:11.99Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 16,
               "Title": "TagsController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\TagsController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\TagsController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\TagsController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\TagsController.cs",
-              "ViewState": "AQIAABUAAAAAAAAAAADwvywAAAABAAAA",
+              "ViewState": "AQIAACMAAAAAAAAAAAAYwDQAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:18:00.604Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 17,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Controllers\\UsersController.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Controllers\\UsersController.cs",
               "RelativeToolTip": "SongsProject.Api\\Controllers\\UsersController.cs",
-              "ViewState": "AQIAABUAAAAAAAAAAADwvywAAAABAAAA",
+              "ViewState": "AQIAACUAAAAAAAAAAAAYwDYAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:17:43.167Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SongsProject.Services.csproj",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongsProject.Services.csproj",
               "RelativeDocumentMoniker": "SongsProject.Services\\SongsProject.Services.csproj",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongsProject.Services.csproj",
               "RelativeToolTip": "SongsProject.Services\\SongsProject.Services.csproj",
-              "ViewState": "AQIAAAYAAAAAAAAAAAAqwBcAAAAOAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAOAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-03-11T01:16:48.92Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Program.cs",
               "RelativeDocumentMoniker": "SongsProject.Api\\Program.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Api\\Program.cs",
               "RelativeToolTip": "SongsProject.Api\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABVAAAA",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACQAAAAsAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:15:38.567Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
               "Title": "ServiceDependencies.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\ServiceDependencies.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\ServiceDependencies.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\ServiceDependencies.cs",
               "RelativeToolTip": "SongsProject.Services\\ServiceDependencies.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAABAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:13:18.055Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 5,
               "Title": "ListeningHistoryServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\ListeningHistoryServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\ListeningHistoryServiceImpl.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\ListeningHistoryServiceImpl.cs",
               "RelativeToolTip": "SongsProject.Services\\ListeningHistoryServiceImpl.cs",
-              "ViewState": "AQIAAA8AAAAAAAAAAAA2wCMAAAABAAAA",
+              "ViewState": "AQIAABAAAAAAAAAAAAAUwCMAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T01:12:32.197Z"
+              "WhenOpened": "2026-03-11T01:12:32.197Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 35,
               "Title": "SongTagServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongTagServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\SongTagServiceImpl.cs",
@@ -542,19 +591,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 20,
               "Title": "RecommendationServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\RecommendationServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\RecommendationServiceImpl.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\RecommendationServiceImpl.cs",
               "RelativeToolTip": "SongsProject.Services\\RecommendationServiceImpl.cs",
-              "ViewState": "AQIAABkAAAAAAAAAAAAcwC0AAAABAAAA",
+              "ViewState": "AQIAABsAAAAAAAAAAAA3wC0AAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T01:11:45.723Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 36,
               "Title": "TagServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\TagServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\TagServiceImpl.cs",
@@ -566,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 37,
               "Title": "UserServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\UserServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\UserServiceImpl.cs",
@@ -578,19 +627,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 1,
               "Title": "SongServiceImpl.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongServiceImpl.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\SongServiceImpl.cs",
               "ToolTip": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\SongServiceImpl.cs",
               "RelativeToolTip": "SongsProject.Services\\SongServiceImpl.cs",
-              "ViewState": "AQIAADcAAAAAAAAAAADwv0gAAAABAAAA",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwFgAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T01:09:48.193Z"
+              "WhenOpened": "2026-03-11T01:09:48.193Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 38,
               "Title": "IListeningHistoryService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Interfaces\\IListeningHistoryService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\Interfaces\\IListeningHistoryService.cs",
@@ -602,7 +652,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 39,
               "Title": "ISongTagService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Interfaces\\ISongTagService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\Interfaces\\ISongTagService.cs",
@@ -614,7 +664,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 19,
               "Title": "IRecommendationService.cs",
               "DocumentMoniker": "C:\\Users\\user1\\Desktop\\programming\\SongsProject\\SongsProject.Services\\Interfaces\\IRecommendationService.cs",
               "RelativeDocumentMoniker": "SongsProject.Services\\Interfaces\\IRecommendationService.cs",

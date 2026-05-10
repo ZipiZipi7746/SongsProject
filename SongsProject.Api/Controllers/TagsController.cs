@@ -9,7 +9,6 @@ namespace SongsProject.Api.Controllers
     public class TagsController : ControllerBase
     {
         private readonly ITagService _service;
-
         public TagsController(ITagService service) { _service = service; }
 
         [HttpGet]
@@ -18,27 +17,36 @@ namespace SongsProject.Api.Controllers
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(int id)
         {
+            if (id <= 0) return BadRequest("מזהה תגית לא תקין");
             var tag = await _service.GetByIdAsync(id);
-            if (tag == null) return NotFound();
+            if (tag == null) return NotFound("תגית לא נמצאה");
             return Ok(tag);
         }
 
         [HttpPost]
-        public async Task<IActionResult> Add(Tag tag) => Ok(await _service.AddAsync(tag));
+        public async Task<IActionResult> Add(Tag tag)
+        {
+            if (string.IsNullOrWhiteSpace(tag.TagName) || tag.TagName.Length < 2)
+                return BadRequest("שם תגית חייב להכיל לפחות 2 תווים");
+            return Ok(await _service.AddAsync(tag));
+        }
 
         [HttpPatch("{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] Dictionary<string, object> fields)
         {
+            if (id <= 0) return BadRequest("מזהה תגית לא תקין");
+            if (fields == null || fields.Count == 0) return BadRequest("לא הוזנו שדות לעדכון");
             var result = await _service.UpdateAsync(id, fields);
-            if (result == null) return NotFound();
+            if (result == null) return NotFound("תגית לא נמצאה");
             return Ok(result);
         }
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
+            if (id <= 0) return BadRequest("מזהה תגית לא תקין");
             var result = await _service.DeleteAsync(id);
-            if (!result) return NotFound();
+            if (!result) return NotFound("תגית לא נמצאה");
             return Ok();
         }
     }

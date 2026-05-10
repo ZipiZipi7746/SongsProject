@@ -1,4 +1,5 @@
-﻿using SongsProject.Models;
+﻿using Microsoft.Extensions.Configuration;
+using SongsProject.Models;
 using SongsProject.Models.DTOs;
 using SongsProject.Repositories.Interfaces;
 using SongsProject.Services.Interfaces;
@@ -8,8 +9,13 @@ namespace SongsProject.Services
     public class SongServiceImpl : ISongService
     {
         private readonly ISongRepository _repo;
+        private readonly AIService _aiService;
 
-        public SongServiceImpl(ISongRepository repo) { _repo = repo; }
+        public SongServiceImpl(ISongRepository repo, IConfiguration config)
+        {
+            _repo = repo;
+            _aiService = new AIService(config);
+        }
 
         public IEnumerable<SongDto> GetAll() => _repo.GetAll().ToList().Select(Mapper.ToDto);
 
@@ -41,6 +47,20 @@ namespace SongsProject.Services
         {
             var song = await _repo.GetByIdAsync(id);
             if (song == null) return false;
+
+            // מחיקת קובץ השמע מהשרת
+            if (!string.IsNullOrWhiteSpace(song.AudioUrl))
+            {
+                try
+                {
+                    var fileName = Path.GetFileName(song.AudioUrl);
+                    var filePath = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "audio", fileName);
+                    if (File.Exists(filePath))
+                        File.Delete(filePath);
+                }
+                catch { }
+            }
+
             await _repo.DeleteAsync(song);
             return true;
         }
@@ -52,10 +72,7 @@ namespace SongsProject.Services
             {
                 await fileStream.CopyToAsync(file);
             }
-
-            var aiService = new AIService();
-            var result = await aiService.AnalyzeSongMetadata(tempPath);
-
+            var result = await _aiService.AnalyzeSongMetadata(tempPath);
             var song = new Song
             {
                 Title = result.Title,
@@ -64,7 +81,6 @@ namespace SongsProject.Services
                 LyricsSummary = result.Summary,
                 ReleaseDate = DateTime.Now
             };
-
             await _repo.AddSongAsync(song);
             File.Delete(tempPath);
             return Mapper.ToDto(song);

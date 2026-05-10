@@ -22,5 +22,14 @@
 		<Reference Include="Microsoft.Extensions.Configuration.Abstractions">
 			<HintPath>C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App\8.0.24\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
 		</Reference>
+		<Reference Include="Microsoft.Extensions.Caching.Memory">
+			<HintPath>C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App\8.0.24\Microsoft.Extensions.Caching.Memory.dll</HintPath>
+		</Reference>
+		<Reference Include="Microsoft.Extensions.Caching.Abstractions">
+			<HintPath>C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App\8.0.24\Microsoft.Extensions.Caching.Abstractions.dll</HintPath>
+		</Reference>
+		<Reference Include="Microsoft.Extensions.Primitives">
+			<HintPath>C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App\8.0.24\Microsoft.Extensions.Primitives.dll</HintPath>
+		</Reference>
 	</ItemGroup>
 </Project>
