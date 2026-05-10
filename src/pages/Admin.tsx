@@ -3,8 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { fetchSongs, deleteSong, updateSong, addSong } from "../store/songsSlice";
 import { Song } from "../api/songsApi";
 import { RootState, AppDispatch } from "../store/store";
-import { Plus, Trash2, Music, Upload, X, Pencil, Check } from "lucide-react";
-
+import { Plus, Trash2, Music, Upload, X, Pencil, Check, CheckCircle, AlertCircle } from "lucide-react";
 
 interface EditForm {
   [key: string]: string;
@@ -13,7 +12,6 @@ interface EditForm {
   genre: string;
   lyricsSummary: string;
 }
-
 
 export default function Admin() {
   const dispatch = useDispatch<AppDispatch>();
@@ -27,46 +25,88 @@ export default function Admin() {
   const [editForm, setEditForm] = useState<EditForm>({
     title: "", artistName: "", genre: "", lyricsSummary: ""
   });
+  const [toast, setToast] = useState<{ message: string; type: "success" | "error" } | null>(null);
 
   useEffect(() => {
     dispatch(fetchSongs());
   }, [dispatch]);
 
+  useEffect(() => {
+    if (toast) {
+      const timer = setTimeout(() => setToast(null), 3000);
+      return () => clearTimeout(timer);
+    }
+  }, [toast]);
+
+  const showToast = (message: string, type: "success" | "error") => {
+    setToast({ message, type });
+  };
+
   const handleUpload = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!audioFile || !artistName) return;
     setSaving(true);
-    await dispatch(addSong({ audioFile, artistName }));
-    setArtistName("");
-    setAudioFile(null);
-    setShowForm(false);
+    try {
+      await dispatch(addSong({ audioFile, artistName })).unwrap();
+      setArtistName("");
+      setAudioFile(null);
+      setShowForm(false);
+      showToast("השיר נוסף בהצלחה!", "success");
+    } catch (error: unknown) {
+      const err = error as { message?: string };
+      showToast(err.message || "שגיאה בהוספת השיר", "error");
+    }
     setSaving(false);
   };
 
   const handleDelete = async (id: number) => {
     if (!confirm("למחוק את השיר?")) return;
-    dispatch(deleteSong(id));
+    try {
+      await dispatch(deleteSong(id)).unwrap();
+      showToast("השיר נמחק בהצלחה", "success");
+    } catch {
+      showToast("שגיאה במחיקת השיר", "error");
+    }
   };
 
-
-
-const startEdit = (song: Song) => {
-  setEditingSong(song.songId);
-  setEditForm({
-    title: song.title,
-    artistName: song.artistName,
-    genre: song.genre,
-    lyricsSummary: song.lyricsSummary ?? "",
-  });
-};
+  const startEdit = (song: Song) => {
+    setEditingSong(song.songId);
+    setEditForm({
+      title: song.title,
+      artistName: song.artistName,
+      genre: song.genre,
+      lyricsSummary: song.lyricsSummary ?? "",
+    });
+  };
 
   const handleSaveEdit = async (id: number) => {
-    await dispatch(updateSong({ id, fields: editForm }));
-    setEditingSong(null);
+    try {
+      await dispatch(updateSong({ id, fields: editForm })).unwrap();
+      setEditingSong(null);
+      showToast("השיר עודכן בהצלחה", "success");
+    } catch {
+      showToast("שגיאה בעדכון השיר", "error");
+    }
   };
 
   return (
     <div style={{ direction: "rtl" }}>
+      {/* Toast */}
+      {toast && (
+        <div style={{
+          position: "fixed", top: "80px", left: "50%", transform: "translateX(-50%)",
+          background: toast.type === "success" ? "rgba(52,211,153,0.15)" : "rgba(248,113,113,0.15)",
+          border: `1px solid ${toast.type === "success" ? "#34D399" : "#F87171"}`,
+          borderRadius: "12px", padding: "12px 24px", zIndex: 999,
+          display: "flex", alignItems: "center", gap: "8px", color: "white"
+        }}>
+          {toast.type === "success"
+            ? <CheckCircle size={16} color="#34D399" />
+            : <AlertCircle size={16} color="#F87171" />}
+          {toast.message}
+        </div>
+      )}
+
       <div className="admin-header">
         <h1 className="gradient-text songs-title">ניהול מאגר שירים</h1>
         <button onClick={() => setShowForm(!showForm)} className="btn-primary" style={{ display: "flex", alignItems: "center", gap: "8px" }}>

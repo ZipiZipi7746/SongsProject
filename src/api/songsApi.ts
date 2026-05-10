@@ -1,7 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:5219/api";
-
+const BASE_URL = "/api";
 const api = axios.create({
   baseURL: BASE_URL,
 });
@@ -59,7 +58,8 @@ export const songsApi = {
     return res.data;
   },
 
-  uploadSong: async (audioFile: File, artistName: string): Promise<Song> => {
+uploadSong: async (audioFile: File, artistName: string): Promise<Song> => {
+  try {
     const formData = new FormData();
     formData.append("audioFile", audioFile);
     formData.append("artistName", artistName);
@@ -67,7 +67,12 @@ export const songsApi = {
       headers: { "Content-Type": "multipart/form-data" },
     });
     return res.data;
-  },
+  } catch (error: unknown) {
+    const err = error as { response?: { data?: string } };
+    const message = err.response?.data || "שגיאה בהעלאת השיר";
+    throw new Error(message);
+  }
+},
 
   deleteSong: async (id: number): Promise<void> => {
     await api.delete(`/Songs/${id}`);

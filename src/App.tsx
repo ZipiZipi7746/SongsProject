@@ -5,6 +5,7 @@ import Login from "./pages/Login";
 import Songs from "./pages/Songs";
 import Admin from "./pages/Admin";
 import History from "./pages/History";
+import NotFound from "./pages/NotFound";
 
 function AppRoutes() {
   const { user, loading } = useAuth();
@@ -18,13 +19,13 @@ function AppRoutes() {
   if (!user) return <Login />;
 
   return (
-    <Routes>
+      <Routes>
       <Route path="/" element={<Layout />}>
         <Route index element={<Navigate to="/songs" />} />
         <Route path="songs" element={<Songs />} />
         {user.role === "Admin" && <Route path="admin" element={<Admin />} />}
-        <Route path="*" element={<Navigate to="/songs" />} />
       </Route>
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
